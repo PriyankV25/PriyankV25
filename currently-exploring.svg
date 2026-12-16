@@ -11,7 +11,7 @@
       <stop offset="100%" stop-color="#B99A5C"/>
     </linearGradient>
   </defs>
-
+ 
   <!-- Background -->
   <rect width="1000" height="480" rx="22" fill="url(#bg)"/>
   <rect x="1" y="1" width="998" height="478" rx="21"
