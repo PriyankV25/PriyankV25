@@ -53,28 +53,13 @@
 
 ## 📈 Engineering Philosophy
 
-```text
-┌──────────────────────────────────────────────────────┐
-│                                                      │
-│   DISCOVER  →  AUTOMATE  →  OBSERVE  →  IMPROVE      │
-│                                                  ↓   │
-│      Problem   ←   Solution   ←   Metrics   ←   RCA  │
-│                                                      │
-└──────────────────────────────────────────────────────┘
-```
-
-I enjoy working at the intersection of:
-
-**⚡ Automation** · **⚙️ DevOps** · **☁️ Cloud** · **📊 Data** · **🤖 AI**
-<br><br>
-### 🎯 Engineering Principles
-
-| ⚡ Fast | 🔁 Repeatable | 📈 Scalable | 🔍 Observable | 🛡️ Reliable | 🧩 Maintainable |
-| :----: | :-----------: | :---------: | :-----------: | :----------: | :-------------: |
-|  Speed |  Consistency  |    Growth   |   Visibility  |   Stability  |  Sustainability |
+<p align="center">
+  <img src="./engineering-philosophy.svg"
+       width="100%"
+       alt="Priyank Saxena - Engineering Philosophy and Principles">
+</p>
 
 
-<br><br>
 ## 🧪 Currently Exploring
 
 | ☁️ Cloud Engineering  |  ☸️ DevOps   |   🤖 AI & Automation   |
