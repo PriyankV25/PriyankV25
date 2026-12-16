@@ -1,0 +1,105 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#091D16"/>
+      <stop offset="100%" stop-color="#102D22"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B99A5C"/>
+      <stop offset="50%" stop-color="#E6CE91"/>
+      <stop offset="100%" stop-color="#B99A5C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="480" rx="22" fill="url(#bg)"/>
+  <rect x="1" y="1" width="998" height="478" rx="21"
+        fill="none" stroke="#42664E" stroke-opacity=".65"/>
+
+  <!-- Header -->
+  <text x="55" y="48" fill="#D8B979" font-family="Arial"
+        font-size="11" font-weight="bold" letter-spacing="3">
+    FUTURE-FOCUSED ENGINEERING
+  </text>
+  <text x="55" y="96" fill="#EDF3EC" font-family="Arial"
+        font-size="37" font-weight="bold">
+    Currently Exploring
+  </text>
+  <text x="55" y="126" fill="#A9BBAE" font-family="Arial" font-size="14">
+    Exploring emerging technologies to build intelligent systems and smarter automation.
+  </text>
+  <rect x="55" y="148" width="890" height="1" fill="#496B56"/>
+
+  <!-- Left Card: Intelligence -->
+  <rect x="55" y="174" width="435" height="235" rx="16"
+        fill="#194532" stroke="#52765B" stroke-opacity=".75"/>
+  <rect x="55" y="174" width="435" height="4" rx="2" fill="url(#gold)"/>
+
+  <text x="83" y="210" fill="#D8B979" font-family="Arial"
+        font-size="11" font-weight="bold" letter-spacing="2">
+    01 / INTELLIGENCE
+  </text>
+
+  <text x="83" y="251" fill="#EDF3EC" font-family="Arial"
+        font-size="24" font-weight="bold">
+    Artificial Intelligence
+  </text>
+  <text x="83" y="281" fill="#EDF3EC" font-family="Arial"
+        font-size="24" font-weight="bold">
+    &amp; Agentic Systems
+  </text>
+
+  <rect x="83" y="301" width="52" height="3" rx="1.5" fill="url(#gold)"/>
+
+  <text x="83" y="339" fill="#C4D2C6" font-family="Arial" font-size="14">
+    <tspan x="83" dy="0">Exploring LLMs, RAG, and Agentic AI to build</tspan>
+    <tspan x="83" dy="23">intelligent applications and autonomous systems.</tspan>
+  </text>
+
+  <rect x="83" y="376" width="379" height="1" fill="#52765B"/>
+  <text x="83" y="397" fill="#D8B979" font-family="Arial"
+        font-size="10" font-weight="bold" letter-spacing=".5">
+    LLMs  ·  RAG  ·  AI AGENTS
+  </text>
+
+  <!-- Right Card: Execution -->
+  <rect x="510" y="174" width="435" height="235" rx="16"
+        fill="#214A35" stroke="#52765B" stroke-opacity=".75"/>
+  <rect x="510" y="174" width="435" height="4" rx="2" fill="url(#gold)"/>
+
+  <text x="538" y="210" fill="#D8B979" font-family="Arial"
+        font-size="11" font-weight="bold" letter-spacing="2">
+    02 / EXECUTION
+  </text>
+
+  <text x="538" y="251" fill="#EDF3EC" font-family="Arial"
+        font-size="24" font-weight="bold">
+    Intelligent Automation
+  </text>
+
+  <rect x="538" y="301" width="52" height="3" rx="1.5" fill="url(#gold)"/>
+
+  <text x="538" y="339" fill="#C4D2C6" font-family="Arial" font-size="14">
+    <tspan x="538" dy="0">Combining Python, AI agents, and RPA to create</tspan>
+    <tspan x="538" dy="23">smarter workflows and reduce repetitive manual tasks.</tspan>
+  </text>
+
+  <rect x="538" y="376" width="379" height="1" fill="#52765B"/>
+  <text x="538" y="397" fill="#D8B979" font-family="Arial"
+        font-size="10" font-weight="bold" letter-spacing=".5">
+    PYTHON  ·  RPA  ·  AI WORKFLOWS
+  </text>
+
+  <!-- Vision -->
+  <rect x="55" y="430" width="890" height="32" rx="9"
+        fill="#102D22" stroke="#496B56"/>
+  <text x="76" y="451" fill="#D8B979" font-family="Arial"
+        font-size="9" font-weight="bold" letter-spacing="1.5">
+    THE VISION
+  </text>
+  <text x="920" y="451" text-anchor="end" fill="#EDF3EC"
+        font-family="Arial" font-size="14" font-weight="bold">
+    Engineering intelligent systems. Enabling autonomous execution.
+  </text>
+</svg>
