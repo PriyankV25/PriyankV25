@@ -40,50 +40,14 @@
 
 <br>
 
-## 📜 Certifications & Learning
-<table>
-<tr>
-<td>☕</td>
-<td><b>Java</b></td>
-<td>HackerRank</td>
-</tr>
-<tr>
-<td>🐍</td>
-<td><b>Flask Python</b></td>
-<td>Great Learning</td>
-</tr>
-<tr>
-<td>🐧</td>
-<td><b>Linux Tutorial</b></td>
-<td>Great Learning</td>
-</tr>
-<tr>
-<td>🌐</td>
-<td><b>Google IT Support Fundamentals</b></td>
-<td>Coursera</td>
-</tr>
-<tr>
-<td>⛓️</td>
-<td><b>Blockchain Technology & Management</b></td>
-<td>Amity</td>
-</tr>
-<tr>
-<td>🐍</td>
-<td><b>Python</b></td>
-<td>LinkedIn</td>
-</tr>
-<tr>
-<td>🌐</td>
-<td><b>Web Development</b></td>
-<td>Internshala</td>
-</tr>
-<tr>
-<td>🎤</td>
-<td><b>GDG DevFest India</b></td>
-<td>GDG</td>
-</tr>
-</table>
 
+## 📜 Certifications & Learning
+
+<p align="center">
+  <img src="./certifications.svg"
+       width="100%"
+       alt="Priyank Saxena - Certifications and Learning">
+</p>
 <br>
 
 
