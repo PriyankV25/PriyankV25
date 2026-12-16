@@ -43,12 +43,9 @@
 
   <text x="83" y="251" fill="#EDF3EC" font-family="Arial"
         font-size="24" font-weight="bold">
-    Artificial Intelligence
+    Artificial Intelligence &amp; Agentic
   </text>
-  <text x="83" y="281" fill="#EDF3EC" font-family="Arial"
-        font-size="24" font-weight="bold">
-    &amp; Agentic Systems
-  </text>
+  
 
   <rect x="83" y="301" width="52" height="3" rx="1.5" fill="url(#gold)"/>
 
