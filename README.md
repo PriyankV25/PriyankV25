@@ -62,12 +62,13 @@
 
 ## 🧪 Currently Exploring
 
-| ☁️ Cloud Engineering  |  ☸️ DevOps   |   🤖 AI & Automation   |
-| :------------------:  | :-----------: | :--------------------: |
-|          AWS          |   Kubernetes  |      Generative AI     |
-|         Azure         |     GitOps    | Intelligent Automation |
-| Google Cloud Platform |     CI/CD     |   AI-assisted DevOps   |
-|   Cloud Automation    | Observability |    Automation Agents   |
+<p align="center">
+  <img
+    src="./currently-exploring.svg"
+    width="100%"
+    alt="Currently Exploring - Artificial Intelligence and Intelligent Automation"
+  />
+</p>
 
 <!--
 📊 GitHub Activity
