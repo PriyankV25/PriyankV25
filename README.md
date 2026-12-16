@@ -54,7 +54,7 @@
 ## 📈 Engineering Philosophy
 
 <p align="center">
-  <img src="./engineering-philosophy.svg"
+  <img src="./engineering_philosophy.svg"
        width="100%"
        alt="Priyank Saxena - Engineering Philosophy and Principles">
 </p>
