@@ -6,9 +6,12 @@
 <table align="center" cellpadding="14" cellspacing="0"
        style="border: 2px solid #39ff88; border-radius: 18px; background: #07110b;">
   <tr>
-   <td align="center" valign="middle" style="padding: 18px;">
-      <img src="./info-card.svg" width="600" alt="PriyankV25 developer profile">
-    </td>
+   <p align="center">
+  <img src="./info-card.svg"
+       width="100%"
+       alt="Priyank Saxena - Software Engineer Profile">
+       </p>
+         
   </tr>
 </table>
 
