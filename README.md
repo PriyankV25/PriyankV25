@@ -6,11 +6,6 @@
 <table align="center" cellpadding="14" cellspacing="0"
        style="border: 2px solid #39ff88; border-radius: 18px; background: #07110b;">
   <tr>
-    <td align="center" valign="middle"
-        style="border-right: 1px solid #1f9d5c; padding: 18px;">
-      <img src="./ascii.svg" width="300" alt="Animated ASCII portrait">
-    </td>
-
    <td align="center" valign="middle" style="padding: 18px;">
       <img src="./info-card.svg" width="600" alt="PriyankV25 developer profile">
     </td>
