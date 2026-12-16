@@ -1,99 +1,128 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="390" viewBox="0 0 820 390"
-role="img" aria-label="Animated Neofetch-style developer profile for PriyankV25">
-<defs>
-  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-    <feGaussianBlur stdDeviation="1.1" result="blur"/>
-    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-  </filter>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop stop-color="#0b0f0d"/><stop offset="1" stop-color="#111a14"/>
-  </linearGradient>
-  <style>
-    .m{font-family:"DejaVu Sans Mono","Liberation Mono",monospace}
-    .label{fill:#b7ffcf;font-weight:700}
-    .value{fill:#e7f5eb}
-    .ascii{fill:#b7ffcf;font-weight:700;filter:url(#glow)}
-    .cursor{animation:blink 1s steps(2,start) infinite}
-    @keyframes blink{50%{opacity:0}}
-    .scan{animation:scan 4.8s linear infinite}
-    @keyframes scan{
-      from{transform:translateY(-70px);opacity:0}
-      20%{opacity:.16} 60%{opacity:.05}
-      to{transform:translateY(470px);opacity:0}
-    }
-  </style>
-</defs>
 
-<rect x="1" y="1" width="818" height="388" rx="11"
-      fill="url(#bg)" stroke="#6f8f79" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000"
+     height="390"
+     viewBox="0 0 1000 390"
+     role="img"
+     aria-labelledby="title desc">
 
-<!-- Terminal header -->
-<rect x="1" y="1" width="818" height="34" rx="11" fill="#0e1510"/>
-<circle cx="21" cy="18" r="5" fill="#6f8f79"/>
-<circle cx="39" cy="18" r="5" fill="#6f8f79"/>
-<circle cx="57" cy="18" r="5" fill="#6f8f79"/>
-<text x="78" y="23" class="m" font-size="13" fill="#6f8f79">
-GITHUB_PROFILE — PriyankV25
-</text>
+  <title id="title">Priyank Saxena - Developer Profile</title>
+  <desc id="desc">Software Engineer specializing in automation, Python, endpoint engineering and AI systems.</desc>
 
-<!-- Developer mark -->
-<g class="m ascii" font-size="15">
-<text x="30" y="86">      ████████</text>
-<text x="30" y="105">    ██        ██</text>
-<text x="30" y="124">   ██   &lt;&gt;     ██</text>
-<text x="30" y="143">   ██  /██\    ██</text>
-<text x="30" y="162">    ██  ██   ██</text>
-<text x="30" y="181">      ████████</text>
-<text x="30" y="200">        ██</text>
-<text x="30" y="219">      ██████</text>
-</g>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071510"/>
+      <stop offset="100%" stop-color="#0b1915"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#39ff88"/>
+      <stop offset="100%" stop-color="#00bfa5"/>
+    </linearGradient>
+  </defs>
 
-<text x="30" y="250" class="m" font-size="12" fill="#6f8f79">
-automation.engineering()
-</text>
+  <!-- Background -->
+  <rect width="1000" height="390" rx="16"
+        fill="url(#bg)" stroke="#236b48" stroke-width="2"/>
 
-<!-- Profile info -->
-<text x="285" y="73" class="m label" font-size="16">
-PriyankV25@github.com
-</text>
-<line x1="285" y1="87" x2="780" y2="87" stroke="#6f8f79"/>
+  <!-- Header -->
+  <rect x="1" y="1" width="998" height="5" rx="3"
+        fill="url(#accent)"/>
 
-<text x="285" y="113" class="m" font-size="13">
-<tspan class="label">role</tspan><tspan class="value">        Software Engineer</tspan>
-</text>
+  <text x="32" y="43" fill="#39ff88"
+        font-family="monospace" font-size="13">
+    DEVELOPER PROFILE / SYSTEM INFORMATION
+  </text>
 
-<text x="285" y="138" class="m" font-size="13">
-<tspan class="label">focus</tspan><tspan class="value">       Automation • DevOps • Development • GenAI • Cloud</tspan>
-</text>
+  <text x="32" y="88" fill="#e8fff1"
+        font-family="Arial, sans-serif"
+        font-size="34" font-weight="bold">
+    Priyank Saxena
+  </text>
 
-<text x="285" y="163" class="m" font-size="13">
-<tspan class="label">os</tspan><tspan class="value">          Windows / macOS / Linux</tspan>
-</text>
+  <text x="32" y="116" fill="#8ce8b1"
+        font-family="monospace" font-size="17">
+    Software Engineer | Automation &amp; AI Systems
+  </text>
 
-<text x="285" y="188" class="m" font-size="13">
-<tspan class="label">scripting</tspan><tspan class="value">    Python / PowerShell / Bash / CMD / C#</tspan>
-</text>
+  <line x1="32" y1="137" x2="968" y2="137"
+        stroke="#24553b"/>
 
-<text x="285" y="213" class="m" font-size="13">
-<tspan class="label">editor</tspan><tspan class="value">       VS Code</tspan>
-</text>
+  <!-- Main information -->
+  <text x="32" y="169" fill="#39ff88"
+        font-family="monospace" font-size="14"
+        font-weight="bold">01 / PROFESSIONAL FOCUS</text>
 
-<text x="285" y="238" class="m" font-size="13">
-<tspan class="label">automation</tspan><tspan class="value">   Endpoint • Remediation • Installers</tspan>
-</text>
-<text x="398" y="260" class="m value" font-size="13">Agentic • Workflows</text>
+  <text x="32" y="196" fill="#d4e9dc"
+        font-family="Arial" font-size="15">
+    Endpoint Engineering • Cross-Platform Automation
+  </text>
+  <text x="32" y="220" fill="#d4e9dc"
+        font-family="Arial" font-size="15">
+    Python Development • AI &amp; Agentic Systems
+  </text>
 
-<text x="285" y="288" class="m" font-size="13">
-<tspan class="label">pipelines</tspan><tspan class="value">    Patch Intelligence • CI/CD</tspan>
-</text>
-<text x="398" y="310" class="m value" font-size="13">Observability • Deployments</text>
+  <text x="32" y="263" fill="#39ff88"
+        font-family="monospace" font-size="14"
+        font-weight="bold">02 / TECHNOLOGY STACK</text>
 
-<line x1="285" y1="330" x2="780" y2="330" stroke="#6f8f79" opacity=".5"/>
+  <text x="32" y="290" fill="#d4e9dc"
+        font-family="Arial" font-size="15">
+    Python • PowerShell • Bash • C# • JavaScript
+  </text>
+  <text x="32" y="314" fill="#d4e9dc"
+        font-family="Arial" font-size="15">
+    LangChain • LLMs • RAG • Multi-Agent Systems
+  </text>
+  <text x="32" y="338" fill="#d4e9dc"
+        font-family="Arial" font-size="15">
+    Windows • macOS • Linux • Git • Docker
+  </text>
 
-<text x="285" y="354" class="m" font-size="12" fill="#b7ffcf">
-$ whoami <tspan class="value">Software Engineer</tspan><tspan class="cursor">█</tspan>
-</text>
+  <!-- Right panel -->
+  <rect x="690" y="153" width="278" height="208"
+        rx="10" fill="#0d2118"
+        stroke="#24553b"/>
 
-<rect class="scan" x="10" y="35" width="800" height="48"
-      fill="#b7ffcf" pointer-events="none"/>
+  <text x="714" y="181" fill="#39ff88"
+        font-family="monospace" font-size="14"
+        font-weight="bold">03 / ENGINEERING</text>
+
+  <text x="714" y="214" fill="#e8fff1"
+        font-family="Arial" font-size="23"
+        font-weight="bold">200+</text>
+  <text x="714" y="234" fill="#91bca1"
+        font-family="Arial" font-size="12">
+    Automation scripts &amp; solutions
+  </text>
+
+  <line x1="714" y1="250" x2="944" y2="250"
+        stroke="#24553b"/>
+
+  <text x="714" y="279" fill="#e8fff1"
+        font-family="Arial" font-size="16"
+        font-weight="bold">AI Projects</text>
+  <text x="714" y="300" fill="#91bca1"
+        font-family="Arial" font-size="12">
+    Research Studio • Echoes.exe
+  </text>
+  <text x="714" y="320" fill="#91bca1"
+        font-family="Arial" font-size="12">
+    RAG • LLMs • Agentic Workflows
+  </text>
+
+  <!-- Footer -->
+  <line x1="32" y1="367" x2="968" y2="367"
+        stroke="#24553b"/>
+
+  <text x="32" y="383" fill="#39ff88"
+        font-family="monospace" font-size="11">
+    GITHUB.COM/PRIYANKV25
+  </text>
+
+  <text x="968" y="383" fill="#91bca1"
+        font-family="monospace" font-size="11"
+        text-anchor="end">
+    BUILD • AUTOMATE • INNOVATE
+  </text>
+
 </svg>
