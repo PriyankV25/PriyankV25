@@ -23,7 +23,7 @@
 ## 👨‍💻 About Me & What I Do
 
 <p align="center">
-  <img src="./about-me.svg"
+  <img src="./about_me.svg"
        width="100%"
        alt="Priyank Saxena - Engineering Profile and What I Do">
 </p>
