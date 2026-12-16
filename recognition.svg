@@ -1,0 +1,243 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="490"
+     viewBox="0 0 1000 490"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">Priyank Saxena - Recognition and Achievements</title>
+  <desc id="desc">Catalyst in Client Engagement 2025, Best Personality Award 2023, and Hacktoberfest 2026 Completionist++.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17150F"/>
+      <stop offset="100%" stop-color="#211B10"/>
+    </linearGradient>
+
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F3C969"/>
+      <stop offset="100%" stop-color="#C58A35"/>
+    </linearGradient>
+
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E6B978"/>
+      <stop offset="100%" stop-color="#B77A43"/>
+    </linearGradient>
+
+    <linearGradient id="openSource" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF9B52"/>
+      <stop offset="100%" stop-color="#F15B78"/>
+    </linearGradient>
+  </defs>
+
+  <!-- BACKGROUND -->
+  <rect width="1000" height="490" rx="18"
+        fill="url(#bg)" stroke="#80632F" stroke-width="1.5"/>
+
+  <rect width="1000" height="5" rx="2" fill="url(#gold)"/>
+
+  <!-- HEADER -->
+  <text x="35" y="42" fill="#E9C878"
+        font-family="monospace" font-size="13"
+        letter-spacing="2">
+    HONORS / RECOGNITION / ACHIEVEMENTS
+  </text>
+
+  <text x="35" y="100" fill="#FFF1C9"
+        font-family="Arial" font-size="36"
+        font-weight="bold">
+    Excellence Recognized.
+  </text>
+
+  <text x="35" y="130" fill="#C9BEA5"
+        font-family="Arial" font-size="15">
+    Celebrating contributions, dedication and professional growth.
+  </text>
+
+  <line x1="35" y1="155" x2="965" y2="155"
+        stroke="#66502D"/>
+
+  <!-- ACHIEVEMENT 01 -->
+  <rect x="35" y="180" width="290" height="245"
+        rx="12" fill="#292214"
+        stroke="#A77C36" stroke-width="1.3"/>
+
+  <rect x="35" y="180" width="5" height="245"
+        rx="2" fill="url(#gold)"/>
+
+  <!-- Trophy -->
+  <g transform="translate(58,204)"
+     fill="none" stroke="#F3C969"
+     stroke-width="2.5" stroke-linecap="round"
+     stroke-linejoin="round">
+    <path d="M10 0 H53 V20
+             C53 35 43 44 31 44
+             C19 44 10 35 10 20 Z"/>
+    <path d="M10 8 H2 V18 C2 29 10 34 18 34"/>
+    <path d="M53 8 H61 V18 C61 29 53 34 45 34"/>
+    <path d="M31 44 V57 M19 57 H43"/>
+    <path d="M31 9 L35 18 L45 19
+             L37 25 L40 35 L31 29
+             L22 35 L25 25 L17 19
+             L27 18 Z"
+          fill="#F3C969" stroke="none"/>
+  </g>
+
+  <text x="58" y="294" fill="#E9C878"
+        font-family="monospace" font-size="11"
+        font-weight="bold">
+    01 / JANUARY 2025
+  </text>
+
+  <text x="58" y="331" fill="#FFF1C9"
+        font-family="Arial" font-size="19"
+        font-weight="bold">
+    Catalyst in Client
+  </text>
+  <text x="58" y="356" fill="#FFF1C9"
+        font-family="Arial" font-size="19"
+        font-weight="bold">
+    Engagement
+  </text>
+
+  <line x1="58" y1="374" x2="302" y2="374"
+        stroke="#66502D"/>
+
+  <text x="58" y="402" fill="#D6B77A"
+        font-family="Arial" font-size="14">
+    Workelevate
+  </text>
+
+  <!-- ACHIEVEMENT 02 -->
+  <rect x="355" y="180" width="290" height="245"
+        rx="12" fill="#292214"
+        stroke="#95663D" stroke-width="1.3"/>
+
+  <rect x="355" y="180" width="5" height="245"
+        rx="2" fill="url(#bronze)"/>
+
+  <!-- Medal -->
+  <g transform="translate(378,201)"
+     stroke="#E6B978"
+     stroke-width="2.5"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <path d="M10 0 H27 V28 L19 22 L10 28 Z"
+          fill="#A66B39"/>
+
+    <path d="M27 0 H44 V28 L35 22 L27 28 Z"
+          fill="#C58A4D"/>
+
+    <circle cx="27" cy="54" r="23" fill="#8D632E"/>
+    <circle cx="27" cy="54" r="17"
+            fill="none" stroke="#F5D59A"/>
+
+    <path d="M27 41 L31 49 L40 50
+             L33 56 L35 66 L27 61
+             L19 66 L21 56 L14 50
+             L23 49 Z"
+          fill="#F5D59A" stroke="none"/>
+  </g>
+
+  <text x="378" y="294" fill="#E6B978"
+        font-family="monospace" font-size="11"
+        font-weight="bold">
+    02 / MAY 2023
+  </text>
+
+  <text x="378" y="331" fill="#FFF1C9"
+        font-family="Arial" font-size="19"
+        font-weight="bold">
+    Best Personality
+  </text>
+  <text x="378" y="356" fill="#FFF1C9"
+        font-family="Arial" font-size="19"
+        font-weight="bold">
+    Award
+  </text>
+
+  <line x1="378" y1="374" x2="622" y2="374"
+        stroke="#66502D"/>
+
+  <text x="378" y="402" fill="#D6B77A"
+        font-family="Arial" font-size="14">
+    Campus Event Winner
+  </text>
+
+  <!-- ACHIEVEMENT 03 -->
+  <rect x="675" y="180" width="290" height="245"
+        rx="12" fill="#2A1B17"
+        stroke="#A95742" stroke-width="1.3"/>
+
+  <rect x="675" y="180" width="5" height="245"
+        rx="2" fill="url(#openSource)"/>
+
+  <!-- Open source recognition emblem -->
+  <g transform="translate(698,202)"
+     stroke="#FFAB75"
+     stroke-width="2.5"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <path d="M27 0 L35 10 L48 7 L49 21
+             L59 28 L51 40 L54 53
+             L40 56 L32 68 L21 59
+             L7 61 L5 47 L-2 37
+             L7 26 L5 13 L19 12 Z"
+          fill="#713C2D" stroke="#F18B64"/>
+
+    <path d="M17 28 L10 35 L17 42"
+          fill="none"/>
+    <path d="M41 28 L48 35 L41 42"
+          fill="none"/>
+    <path d="M36 23 L23 47"
+          fill="none"/>
+
+    <circle cx="29" cy="35" r="29"
+            fill="none" stroke="#FFAB75" opacity="0.55"/>
+  </g>
+
+  <text x="698" y="294" fill="#FFAB75"
+        font-family="monospace" font-size="11"
+        font-weight="bold">
+    03 / NOVEMBER 1, 2026
+  </text>
+
+  <text x="698" y="328" fill="#FFF1C9"
+        font-family="Arial" font-size="18"
+        font-weight="bold">
+    Hacktoberfest 2026
+  </text>
+
+  <text x="698" y="354" fill="#FFAB75"
+        font-family="Arial" font-size="19"
+        font-weight="bold">
+    Completionist++
+  </text>
+
+  <line x1="698" y1="374" x2="942" y2="374"
+        stroke="#754638"/>
+
+  <text x="698" y="400" fill="#E6B99F"
+        font-family="Arial" font-size="12">
+    Hacktoberfest Team &amp; MLH
+  </text>
+
+  <!-- FOOTER -->
+  <line x1="35" y1="453" x2="965" y2="453"
+        stroke="#66502D"/>
+
+  <text x="35" y="477" fill="#F3C969"
+        font-family="monospace" font-size="12"
+        font-weight="bold">
+    03 RECOGNITIONS
+  </text>
+
+  <text x="965" y="477" fill="#C9BEA5"
+        font-family="monospace" font-size="11"
+        text-anchor="end">
+    DEDICATION • IMPACT • OPEN SOURCE • EXCELLENCE
+  </text>
+
+</svg>
