@@ -1,0 +1,240 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="850"
+     viewBox="0 0 1000 850"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">About Priyank Saxena - Engineering Profile</title>
+  <desc id="desc">Software Engineer specializing in enterprise automation, endpoint engineering, DevOps, cloud and intelligent automation.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07150E"/>
+      <stop offset="100%" stop-color="#0C2116"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#39FF88"/>
+      <stop offset="100%" stop-color="#00BFA5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- BACKGROUND -->
+  <rect width="1000" height="850" rx="18"
+        fill="url(#bg)" stroke="#245C3D" stroke-width="1.5"/>
+  <rect width="1000" height="5" rx="2" fill="url(#green)"/>
+
+  <!-- HEADER -->
+  <text x="35" y="40" fill="#39FF88"
+        font-family="monospace" font-size="13" letter-spacing="2">
+    ABOUT ME / ENGINEERING PROFILE
+  </text>
+
+  <text x="35" y="88" fill="#E8FFF1"
+        font-family="Arial" font-size="34" font-weight="bold">
+    Engineering Automation.
+  </text>
+
+  <text x="35" y="128" fill="#39FF88"
+        font-family="Arial" font-size="34" font-weight="bold">
+    Building Intelligence.
+  </text>
+
+  <text x="35" y="159" fill="#A9CBB5"
+        font-family="Arial" font-size="15">
+    Software Engineer | Automation | DevOps | AI Systems
+  </text>
+
+  <text x="35" y="184" fill="#B8D5C2"
+        font-family="Arial" font-size="13">
+    Building reliable, scalable solutions for complex enterprise engineering challenges.
+  </text>
+
+  <line x1="35" y1="207" x2="965" y2="207" stroke="#28563B"/>
+
+  <!-- ENGINEERING IMPACT -->
+  <text x="35" y="237" fill="#39FF88"
+        font-family="monospace" font-size="13" font-weight="bold">
+    01 / ENGINEERING IMPACT
+  </text>
+
+  <g font-family="Arial">
+    <rect x="35" y="254" width="176" height="86" rx="9"
+          fill="#10271A" stroke="#24563A"/>
+    <text x="53" y="294" fill="#39FF88" font-size="30" font-weight="bold">100+</text>
+    <text x="53" y="320" fill="#B8D5C2" font-size="12">Windows troubleshooters</text>
+
+    <rect x="226" y="254" width="176" height="86" rx="9"
+          fill="#10271A" stroke="#24563A"/>
+    <text x="244" y="294" fill="#39FF88" font-size="30" font-weight="bold">50+</text>
+    <text x="244" y="320" fill="#B8D5C2" font-size="12">Silent installers</text>
+
+    <rect x="417" y="254" width="176" height="86" rx="9"
+          fill="#10271A" stroke="#24563A"/>
+    <text x="435" y="294" fill="#39FF88" font-size="30" font-weight="bold">40+</text>
+    <text x="435" y="320" fill="#B8D5C2" font-size="12">macOS remediations</text>
+
+    <rect x="608" y="254" width="176" height="86" rx="9"
+          fill="#10271A" stroke="#24563A"/>
+    <text x="626" y="294" fill="#39FF88" font-size="30" font-weight="bold">200+</text>
+    <text x="626" y="320" fill="#B8D5C2" font-size="12">Automation scripts</text>
+
+    <rect x="799" y="254" width="166" height="86" rx="9"
+          fill="#10271A" stroke="#24563A"/>
+    <text x="817" y="294" fill="#39FF88" font-size="30" font-weight="bold">20+</text>
+    <text x="817" y="320" fill="#B8D5C2" font-size="12">RCA troubleshooters</text>
+  </g>
+
+  <!-- WHAT I DO -->
+  <text x="35" y="378" fill="#39FF88"
+        font-family="monospace" font-size="13" font-weight="bold">
+    02 / WHAT I DO
+  </text>
+
+  <!-- AUTOMATION -->
+  <rect x="35" y="395" width="450" height="145" rx="10"
+        fill="#0E2418" stroke="#28563B"/>
+
+  <rect x="35" y="395" width="4" height="145" rx="2"
+        fill="#39FF88"/>
+
+  <text x="57" y="426" fill="#E8FFF1"
+        font-family="Arial" font-size="18" font-weight="bold">
+    Automation Engineering
+  </text>
+
+  <text x="57" y="454" fill="#B8D5C2"
+        font-family="Arial" font-size="13">
+    • Endpoint remediation &amp; one-click troubleshooters
+  </text>
+  <text x="57" y="478" fill="#B8D5C2"
+        font-family="Arial" font-size="13">
+    • Silent software installation &amp; CLI automation
+  </text>
+  <text x="57" y="502" fill="#B8D5C2"
+        font-family="Arial" font-size="13">
+    • Diagnostic, test &amp; cross-platform automation
+  </text>
+  <text x="57" y="526" fill="#B8D5C2"
+        font-family="Arial" font-size="13">
+    • Root Cause Analysis (RCA) automation
+  </text>
+
+  <!-- DEVOPS -->
+  <rect x="515" y="395" width="450" height="145" rx="10"
+        fill="#0E2418" stroke="#28563B"/>
+
+  <rect x="515" y="395" width="4" height="145" rx="2"
+        fill="#39FF88"/>
+
+  <text x="537" y="426" fill="#E8FFF1"
+        font-family="Arial" font-size="18" font-weight="bold">
+    DevOps &amp; Cloud
+  </text>
+
+  <text x="537" y="454" fill="#B8D5C2"
+        font-family="Arial" font-size="13">
+    • Docker, Kubernetes &amp; Linux environments
+  </text>
+  <text x="537" y="478" fill="#B8D5C2"
+        font-family="Arial" font-size="13">
+    • Helm, Argo CD &amp; GitOps workflows
+  </text>
+  <text x="537" y="502" fill="#B8D5C2"
+        font-family="Arial" font-size="13">
+    • AWS &amp; infrastructure automation
+  </text>
+  <text x="537" y="526" fill="#B8D5C2"
+        font-family="Arial" font-size="13">
+    • CI/CD concepts &amp; observability
+  </text>
+
+  <!-- DATA -->
+  <rect x="35" y="555" width="450" height="145" rx="10"
+        fill="#0E2418" stroke="#28563B"/>
+
+  <rect x="35" y="555" width="4" height="145" rx="2"
+        fill="#00BFA5"/>
+
+  <text x="57" y="586" fill="#E8FFF1"
+        font-family="Arial" font-size="18" font-weight="bold">
+    Data &amp; Intelligence
+  </text>
+
+  <text x="57" y="614" fill="#B8D5C2"
+        font-family="Arial" font-size="13">
+    • Patch intelligence &amp; Microsoft Update metadata
+  </text>
+  <text x="57" y="638" fill="#B8D5C2"
+        font-family="Arial" font-size="13">
+    • Python, Pandas &amp; NumPy
+  </text>
+  <text x="57" y="662" fill="#B8D5C2"
+        font-family="Arial" font-size="13">
+    • Data analysis, dashboards &amp; reporting
+  </text>
+  <text x="57" y="686" fill="#B8D5C2"
+        font-family="Arial" font-size="13">
+    • Automation-driven analytics
+  </text>
+
+  <!-- SOFTWARE ENGINEERING -->
+  <rect x="515" y="555" width="450" height="145" rx="10"
+        fill="#0E2418" stroke="#28563B"/>
+
+  <rect x="515" y="555" width="4" height="145" rx="2"
+        fill="#00BFA5"/>
+
+  <text x="537" y="586" fill="#E8FFF1"
+        font-family="Arial" font-size="18" font-weight="bold">
+    Software Engineering
+  </text>
+
+  <text x="537" y="614" fill="#B8D5C2"
+        font-family="Arial" font-size="13">
+    • Python, PowerShell, Bash &amp; C#
+  </text>
+  <text x="537" y="638" fill="#B8D5C2"
+        font-family="Arial" font-size="13">
+    • Flask &amp; application development
+  </text>
+  <text x="537" y="662" fill="#B8D5C2"
+        font-family="Arial" font-size="13">
+    • Selenium &amp; BeautifulSoup
+  </text>
+  <text x="537" y="686" fill="#B8D5C2"
+        font-family="Arial" font-size="13">
+    • Solution architecture &amp; RCA
+  </text>
+
+  <!-- TECHNOLOGY STACK -->
+  <text x="35" y="740" fill="#39FF88"
+        font-family="monospace" font-size="13" font-weight="bold">
+    03 / TECHNOLOGY &amp; CURRENT EXPLORATION
+  </text>
+
+  <text x="35" y="768" fill="#E8FFF1"
+        font-family="Arial" font-size="13">
+    Python • PowerShell • Bash • C# • Docker • Kubernetes • AWS • GitOps
+  </text>
+
+  <text x="35" y="791" fill="#A9CBB5"
+        font-family="Arial" font-size="12">
+    Exploring: Generative AI • LLMs • RAG • Agentic Systems • Intelligent Automation
+  </text>
+
+  <!-- FOOTER -->
+  <line x1="35" y1="813" x2="965" y2="813" stroke="#28563B"/>
+
+  <text x="35" y="837" fill="#39FF88"
+        font-family="monospace" font-size="11">
+    DISCOVER → AUTOMATE → OBSERVE → IMPROVE
+  </text>
+
+  <text x="965" y="837" fill="#85A993"
+        font-family="monospace" font-size="10"
+        text-anchor="end">
+    PRIYANK SAXENA
+  </text>
+
+</svg>
