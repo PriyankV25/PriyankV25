@@ -32,25 +32,11 @@
 <br><br>
 ## 🏆 Recognition & Achievements
 
-<table> <tr> <td align="center">
-
-🥇 Catalyst in Client Engagement
-
-Workelevate
-
-January 2025
-
-</td>
-
-<td align="center">
-
-🏆 Best Personality Award
-
-Campus Event Winner
-
-May 2023
-
-</td> </tr> </table>
+<p align="center">
+  <img src="./recognition.svg"
+       width="100%"
+       alt="Priyank Saxena - Recognition and Achievements">
+</p>
 
 <br>
 
