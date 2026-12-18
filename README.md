@@ -24,29 +24,20 @@
 </p>
 
 
-<br><br>
-## 🏆 Recognition & Achievements
-
 <p align="center">
   <img src="./recognition.svg"
        width="100%"
        alt="Priyank Saxena - Recognition and Achievements">
 </p>
 
-<br>
 
-
-## 📜 Certifications & Learning
 
 <p align="center">
   <img src="./certifications.svg"
        width="100%"
        alt="Priyank Saxena - Certifications and Learning">
 </p>
-<br>
 
-
-## 📈 Engineering Philosophy
 
 <p align="center">
   <img src="./engineering_philosophy.svg"
@@ -55,7 +46,6 @@
 </p>
 
 
-## 🧪 Currently Exploring
 
 <p align="center">
   <img
@@ -74,8 +64,7 @@
 
 <p align="center"> <img src="https://raw.githubusercontent.com/PriyankV25/PriyankV25/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"> </p>
 -->
-<br><br>
-## 📫 Connect With Me
+
 
 <p align="center">
 
