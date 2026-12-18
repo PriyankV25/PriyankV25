@@ -16,11 +16,6 @@
 </table>
 
 
-<br>
-
-<p align="center"> <img src="https://img.shields.io/badge/Automation-39ff88?style=for-the-badge&logo=robotframework&logoColor=black"> <img src="https://img.shields.io/badge/DevOps-39ff88?style=for-the-badge&logo=azuredevops&logoColor=black"> <img src="https://img.shields.io/badge/Cloud-39ff88?style=for-the-badge&logo=icloud&logoColor=black"> <img src="https://img.shields.io/badge/Generative_AI-39ff88?style=for-the-badge&logo=openai&logoColor=black"> </p>
-
-## 👨‍💻 About Me & What I Do
 
 <p align="center">
   <img src="./about_me.svg"
